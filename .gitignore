@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# WordPress sensitive config
+wp-config.php
+
+# Uploads (usually huge + not needed in repo)
+wp-content/uploads/
+
+# Cache + logs
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/ai1wm-backups/
+wp-content/wflogs/
+*.log
+
+# Optional: exclude mu-plugins if you don't use them
+# wp-content/mu-plugins/
